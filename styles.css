@@ -151,3 +151,7 @@
 .teacher-card>p{font-size:16px;line-height:1.75;color:var(--muted);margin-bottom:14px}
 .teacher-card .teacher-langs{font-size:13px;letter-spacing:.3px;color:#6f603f;border-top:1px solid var(--line);padding-top:14px;margin:0}
 @media(max-width:760px){.teacher-grid{grid-template-columns:1fr}.teacher-card{padding:24px 20px}}
+.teacher-facts{list-style:none;padding:0;margin:0 0 16px}
+.teacher-facts li{position:relative;padding:7px 0 7px 18px;font-size:15px;line-height:1.55;color:var(--ink);border-bottom:1px dashed #e2ded2}
+.teacher-facts li:last-child{border-bottom:0}
+.teacher-facts li:before{content:'';position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:#aa8b52}
