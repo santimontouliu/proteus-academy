@@ -1,1 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://santimontouliu.github.io/proteus-academy/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://santimontouliu.github.io/proteus-academy/</loc><xhtml:link rel="alternate" hreflang="en" href="https://santimontouliu.github.io/proteus-academy/"/><xhtml:link rel="alternate" hreflang="es" href="https://santimontouliu.github.io/proteus-academy/es/"/></url>
+<url><loc>https://santimontouliu.github.io/proteus-academy/es/</loc><xhtml:link rel="alternate" hreflang="en" href="https://santimontouliu.github.io/proteus-academy/"/><xhtml:link rel="alternate" hreflang="es" href="https://santimontouliu.github.io/proteus-academy/es/"/></url>
+<url><loc>https://santimontouliu.github.io/proteus-academy/terms.html</loc></url>
+<url><loc>https://santimontouliu.github.io/proteus-academy/privacy.html</loc></url>
+<url><loc>https://santimontouliu.github.io/proteus-academy/es/terminos.html</loc></url>
+<url><loc>https://santimontouliu.github.io/proteus-academy/es/privacidad.html</loc></url>
+</urlset>
